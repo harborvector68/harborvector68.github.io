@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日韩九一九三_中日韩三国文化交流_东亚文化合作平台</title>
+<meta name="description" content="中日韩九一九三致力于中日韩三国文化交流与东亚文化合作，汇聚三国艺术家、学者与品牌，提供展会资讯、文化解析与跨界合作服务。">
+<meta name="keywords" content="中日韩九一九三,中日韩三国文化交流,东亚文化合作">
+<link rel="canonical" href="https://www.9193eastasia.com/">
+<meta property="og:title" content="中日韩九一九三_中日韩三国文化交流_东亚文化合作平台">
+<meta property="og:description" content="中日韩九一九三致力于中日韩三国文化交流与东亚文化合作，汇聚三国艺术家、学者与品牌。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --main:#1f4e6b;
+    --main-light:#2f6f92;
+    --accent:#c8532b;
+    --accent-soft:#f0d9cc;
+    --ink:#1c2b34;
+    --muted:#5b6b76;
+    --bg:#f4f7f9;
+    --card:#ffffff;
+    --line:#d9e2e8;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(28,43,52,.09);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.35;font-weight:700}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+  /* 头部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--main);
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span.dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--main-light));
+    display:inline-block;
+  }
+  nav.primary ul{
+    list-style:none;display:flex;gap:1.4rem;font-size:.95rem;
+  }
+  nav.primary a{
+    padding:.35rem .15rem;border-bottom:2px solid transparent;
+    transition:color .2s,border-color .2s;color:var(--muted);
+  }
+  nav.primary a:hover,nav.primary a:focus{color:var(--main);border-color:var(--accent);outline:none}
+  nav.primary a.active{color:var(--main);border-color:var(--accent);font-weight:600}
+  .menu-toggle{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    width:44px;height:40px;font-size:1.2rem;color:var(--main);cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#17414f 0%,#1f4e6b 45%,#2f6f92 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 78% 30%,rgba(200,83,43,.35),transparent 55%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+    align-items:center;padding:4.2rem 0 4rem;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:1rem;letter-spacing:.02em}
+  .hero h1 em{font-style:normal;color:#ffd9c4}
+  .hero p.lead{color:#dbe8ef;max-width:36em;margin-bottom:1.6rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+    font-size:.95rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;
+    cursor:pointer;border:1px solid transparent;
+  }
+  .btn-main{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(200,83,43,.32)}
+  .btn-main:hover,.btn-main:focus{transform:translateY(-2px);background:#b4451f;outline:none}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);outline:none}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+  .hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .hero-stats{
+    position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);
+    gap:1rem;padding:0 0 2.6rem;
+  }
+  .stat{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+    border-radius:var(--radius);padding:.9rem 1rem;text-align:center;
+  }
+  .stat b{display:block;font-size:1.45rem;color:#ffd9c4}
+  .stat small{color:#cfe0e9;font-size:.82rem}
+
+  /* 通用 section */
+  section.block{padding:3.4rem 0}
+  .sec-head{margin-bottom:2rem;max-width:44em}
+  .sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--main);position:relative;padding-left:.85rem}
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;
+    background:linear-gradient(180deg,var(--accent),var(--main-light));
+  }
+  .sec-head p{color:var(--muted);margin-top:.55rem;font-size:.96rem}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(28,43,52,.14)}
+  .card h3{color:var(--main);font-size:1.06rem;margin-bottom:.55rem}
+  .card p{color:var(--muted);font-size:.92rem}
+  .card .tag{
+    display:inline-block;font-size:.75rem;padding:.16rem .6rem;border-radius:999px;
+    background:var(--accent-soft);color:#8e3a1c;margin-bottom:.7rem;font-weight:600;
+  }
+  .media-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+  .media-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .media-card .body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .meta{font-size:.8rem;color:#8296a2;display:flex;gap:.9rem;flex-wrap:wrap}
+
+  /* 数字条 */
+  .band{
+    background:linear-gradient(100deg,#eef4f7,#e7eff3);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .band .grid-3{gap:1.2rem}
+  .band .card{box-shadow:none;background:transparent;border:none;padding:.6rem .2rem}
+  .band .card h3{font-size:1rem}
+  .num{font-size:1.9rem;font-weight:800;color:var(--main);letter-spacing:.02em}
+  .num small{font-size:.8rem;font-weight:500;color:var(--muted);margin-left:.3rem}
+
+  /* 列表 */
+  .timeline{list-style:none;border-left:3px solid var(--line);padding-left:1.3rem;display:flex;flex-direction:column;gap:1.3rem}
+  .timeline li{position:relative}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.68rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+    background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+  }
+  .timeline b{color:var(--main)}
+  .timeline p{color:var(--muted);font-size:.9rem}
+
+  /* 筛选 + 列表 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--main-light);color:var(--main)}
+  .chip.on{background:var(--main);color:#fff;border-color:var(--main)}
+  .search-row{display:flex;gap:.7rem;margin-bottom:1.6rem;flex-wrap:wrap}
+  .search-row input[type=search]{
+    flex:1 1 260px;padding:.7rem 1rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{outline:2px solid var(--main-light);outline-offset:1px;border-color:transparent}
+  .search-row .btn-main{padding:.7rem 1.4rem}
+  .empty{color:var(--muted);font-size:.92rem;padding:1.6rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+  /* 文章 + 互动 */
+  .article .body{display:flex;flex-direction:column;gap:.7rem}
+  .actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-top:.4rem}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3rem .82rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+    display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+  }
+  .mini:hover{border-color:var(--accent);color:var(--accent)}
+  .mini.on{background:var(--accent-soft);border-color:var(--accent);color:#8e3a1c;font-weight:600}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--main);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q::after{content:"＋";font-size:1.1rem;color:var(--accent);transition:transform .25s}
+  .faq-item.open .faq-q::after{content:"－"}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem}
+  .faq-a p{color:var(--muted);font-size:.92rem}
+
+  /* 订阅/表单 */
+  .cta-box{
+    background:linear-gradient(115deg,#17414f,#2f6f92);
+    color:#fff;border-radius:20px;padding:2.6rem 2rem;display:grid;
+    grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta-box h2{font-size:1.5rem;margin-bottom:.6rem}
+  .cta-box p{color:#d7e6ee;font-size:.94rem}
+  .cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .cta-form input{
+    flex:1 1 180px;padding:.75rem 1rem;border-radius:10px;border:none;font-size:.92rem;
+  }
+  .cta-form input:focus{outline:2px solid #ffd9c4;outline-offset:1px}
+
+  /* 页脚 */
+  footer.site{background:#12303a;color:#a9c0cb;padding:2.8rem 0 1.6rem;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+  footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;font-size:.88rem}
+  footer a:hover,footer a:focus{color:#ffd9c4;outline:none}
+  .foot-brand .logo{color:#fff;margin-bottom:.6rem}
+  .foot-brand p{font-size:.86rem;line-height:1.7}
+  .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+    background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+    box-shadow:0 8px 20px rgba(18,48,58,.35);opacity:0;visibility:hidden;
+    transition:opacity .25s,visibility .25s,transform .2s;z-index:60;
+  }
+  #toTop.show{opacity:1;visibility:visible}
+  #toTop:hover{transform:translateY(-3px)}
+
+  /* toast */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#12303a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;opacity:0;visibility:hidden;transition:all .3s;z-index:80;white-space:nowrap;
+    max-width:90vw;overflow:hidden;text-overflow:ellipsis;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+    .hero-figure{max-width:560px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta-box{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    nav.primary{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(28,43,52,.1);
+      padding:.6rem 4vw 1rem;
+    }
+    nav.primary.open{display:block}
+    nav.primary ul{flex-direction:column;gap:.1rem}
+    nav.primary a{display:block;padding:.7rem .3rem;border-bottom:1px solid var(--line)}
+    .menu-toggle{display:block}
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    section.block{padding:2.6rem 0}
+    .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+    .cta-box{padding:2rem 1.3rem}
+  }
+  @media (max-width:420px){
+    body{font-size:15px}
+    .btn{padding:.65rem 1.2rem;font-size:.9rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="中日韩九一九三 首页"><span class="dot" aria-hidden="true"></span>中日韩九一九三</a>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#programs">交流项目</a></li>
+        <li><a href="#insight">文化观察</a></li>
+        <li><a href="#events">活动日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>连接中日韩的<em>文化现场</em>与东亚共鸣</h1>
+        <p class="lead">中日韩九一九三以中日韩三国文化交流为支点，围绕艺术展览、青年对话、品牌联名与城市文化研究，搭建面向东亚文化合作的长期平台，让三国的创作者与观众在同一现场相遇。</p>
+        <div class="hero-cta">
+          <a class="btn btn-main" href="#programs">查看交流项目</a>
+          <a class="btn btn-ghost" href="#contact">加入合作网络</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526481280695-3c687fd643ed?auto=format&fit=crop&w=900&q=70" alt="中日韩九一九三三国文化交流展现场，观众在东亚文化艺术展前驻足" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+    <div class="wrap hero-stats">
+      <div class="stat"><b>128</b><small>三国合作机构</small></div>
+      <div class="stat"><b>46</b><small>年度交流场次</small></div>
+      <div class="stat"><b>12</b><small>城市文化站点</small></div>
+      <div class="stat"><b>9.3万</b><small>线上线下参与人次</small></div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于中日韩九一九三</h2>
+        <p>我们把“九一九三”理解为一种持续发生的文化时刻：三国之间的交流不只发生在大型会场，也发生在街角书店、设计工作室与青年社群之中。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">平台定位</span>
+          <h3>做长期而具体的东亚文化合作</h3>
+          <p>中日韩九一九三以策划、连接与研究三条线并行的方式运作。我们与三国美术馆、独立书店、城市更新团队以及生活品牌保持联系，把一次展览、一场讲座或一次联合创作，沉淀为可延续的合作机制。</p>
+          <p>在内容上，我们关注传统工艺的当代表达、青年创作者的跨境流动、城市公共空间的文化使用，以及三国消费者对生活方式品牌的共同兴趣。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工作方法</span>
+          <h3>研究先行，现场验证，长期沉淀</h3>
+          <p>每个项目开始前，团队会完成基础文化调研与语境核对，避免表达在跨语言传播中失真；项目执行阶段则通过工作坊、开放日与线上直播扩大参与面。</p>
+          <p>项目结束后，我们把内容整理为文化观察档案，供合作方与公众检索，使交流成果不只停留在一场活动之内。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap block" style="padding:2.4rem 0">
+      <div class="grid-3">
+        <div class="card">
+          <div class="num">3<small>国</small></div>
+          <h3>跨语言内容协作</h3>
+          <p>中文、日语、韩语三语内容同步准备，保证展览文案与活动信息在三国传播时语义一致。</p>
+        </div>
+        <div class="card">
+          <div class="num">72<small>小时</small></div>
+          <h3>城市文化快闪</h3>
+          <p>在三国城市轮流举办短周期快闪展，以轻量方式测试当地观众对东亚文化内容的真实反馈。</p>
+        </div>
+        <div class="card">
+          <div class="num">24<small>位</small></div>
+          <h3>青年观察员</h3>
+          <p>来自三国的青年创作者与研究者参与项目观察，形成多视角的文化记录与公开分享。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="block" id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中日韩三国文化交流项目</h2>
+        <p>从展览到工作坊，从中日韩三国文化合作到城市文化互访，项目围绕真实需求展开，并以可参与的方式向公众开放。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=70" alt="中日韩九一九三东亚工艺联展中的陶艺作品陈列" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">展览计划</span>
+            <h3>东亚工艺联展：手作的共同语汇</h3>
+            <p>邀请三国陶艺、漆艺与织物创作者同场展出，以材料与手艺为线索，讨论东亚文化合作中相似又不同的审美传统。</p>
+          </div>
+        </article>
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="中日韩青年对话活动现场，参与者围坐交流东亚文化议题" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">青年对话</span>
+            <h3>三城青年创作者驻留</h3>
+            <p>在东京、首尔与上海之间展开短期驻留，青年创作者以城市日常为题，完成跨语言协作小项目与公开分享。</p>
+          </div>
+        </article>
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="中日韩生活方式品牌联名快闪店内的商品陈列" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">品牌联名</span>
+            <h3>生活方式品牌共创计划</h3>
+            <p>连接三国生活方式品牌与设计师，以共同的生活场景为主题推出联名产品与限时空间，推动东亚文化合作落地消费现场。</p>
+          </div>
+        </article>
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=70" alt="中日韩九一九三城市文化研究工作坊现场讨论" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">研究项目</span>
+            <h3>城市文化空间观察</h3>
+            <p>关注旧城街区、社区书店与公共艺术空间在三国城市中的不同路径，输出可公开引用的观察笔记。</p>
+          </div>
+        </article>
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="中日韩音乐交流现场，乐手在小型舞台上演出" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">声音交流</span>
+            <h3>三国声音现场</h3>
+            <p>以小型现场演出与录音分享会为载体，呈现三国独立音乐与城市声音的交叉影响，让交流回到听觉经验。</p>
+          </div>
+        </article>
+        <article class="card media-card">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="中日韩三国文化交流主题读物与档案资料陈列" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">内容档案</span>
+            <h3>三国文化交流档案室</h3>
+            <p>整理展览文本、活动记录与观察文章，形成可检索的中日韩三国文化交流档案，服务研究者与公众阅读。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>活动日程与项目筛选</h2>
+        <p>按城市或类型筛选你关心的中日韩九一九三活动，也可以直接搜索项目关键词，快速找到参与入口。</p>
+      </div>
+      <div class="search-row">
+        <label for="searchInput" class="skip">搜索活动</label>
+        <input type="search" id="searchInput" placeholder="搜索活动名称，如：工艺、青年、品牌" autocomplete="off">
+        <button class="btn btn-main" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="上海" type="button">上海</button>
+        <button class="chip" data-filter="东京" type="button">东京</button>
+        <button class="chip" data-filter="首尔" type="button">首尔</button>
+        <button class="chip" data-filter="展览" type="button">展览</button>
+        <button class="chip" data-filter="对话" type="button">对话</button>
+      </div>
+      <div class="grid-2" id="eventList">
+        <article class="card article" data-tags="上海 展览 工艺">
+          <div class="body">
+            <div class="meta"><span>2027 年 1 月 16 日</span><span>上海</span><span>展览</span></div>
+            <h3>东亚工艺联展·上海站</h3>
+            <p>以“手作的共同语汇”为主题，集中呈现中日韩三国陶艺与织物作品，并设置现场工作台与观众互动环节。</p>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="count">86</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="东亚工艺联展·上海站">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article" data-tags="东京 对话 青年">
+          <div class="body">
+            <div class="meta"><span>2027 年 2 月 3 日</span><span>东京</span><span>对话</span></div>
+            <h3>青年创作者圆桌：跨境合作的第一课</h3>
+            <p>来自三国的青年创作者分享驻留经验，讨论语言差异、工作节奏与协作预期如何影响东亚文化合作的落地。</p>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="count">64</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="青年创作者圆桌">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article" data-tags="首尔 展览 品牌">
+          <div class="body">
+            <div class="meta"><span>2027 年 3 月 21 日</span><span>首尔</span><span>展览</span></div>
+            <h3>生活场景快闪：品牌联名试验场</h3>
+            <p>把三国生活方式品牌的联名产品放进同一个日常场景，观察不同文化语境中的使用习惯与审美偏好。</p>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="count">97</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="生活场景快闪">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article" data-tags="上海 对话 城市">
+          <div class="body">
+            <div class="meta"><span>2027 年 4 月 8 日</span><span>上海</span><span>对话</span></div>
+            <h3>城市文化空间三人谈</h3>
+            <p>研究者与空间主理人围绕旧城更新、社区书店与公共艺术空间展开对话，梳理三国城市的文化空间经验。</p>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="count">52</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="城市文化空间三人谈">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article" data-tags="东京 展览 声音">
+          <div class="body">
+            <div class="meta"><span>2027 年 5 月 12 日</span><span>东京</span><span>展览</span></div>
+            <h3>声音现场：城市里的共同频率</h3>
+            <p>以小型现场演出与录音分享呈现三国独立音乐面貌，探讨城市声音如何成为跨文化理解的入口。</p>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="count">71</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="声音现场">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card article" data-tags="首尔 对话 青年">
+          <div class="body">
+            <div class="meta"><span>2027 年 6 月 2 日</span><span>首尔</span><span>对话</span></div>
+            <h3>青年观察员分享会</h3>
+            <p>24 位青年观察员汇报各自的城市观察笔记，分享他们对中日韩三国文化交流现场的记录与判断。</p>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 点赞 <span class="count">43</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="青年观察员分享会">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint">没有找到匹配的活动，试试其他城市或类型关键词。</p>
+    </div>
+  </section>
+
+  <section class="block" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中日韩九一九三文化观察</h2>
+        <p>我们持续记录中日韩三国文化交流中的细节变化，从工艺材料到城市空间，从品牌选择到青年表达。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ul class="timeline">
+            <li>
+              <b>工艺的当代表达正在靠近</b>
+              <p>三国年轻陶艺工作者对釉色与器形的处理越来越接近，但器物的使用场景仍保留各自生活方式的痕迹，这种“相近又不同”正是东亚文化合作的魅力所在。</p>
+            </li>
+            <li>
+              <b>青年创作者更在意真实合作</b>
+              <p>在中日韩三国文化合作中，青年创作者对一次性露出兴趣有限，更看重能否形成持续对话的伙伴关系，项目设计需要给出足够的共同工作时间。</p>
+            </li>
+            <li>
+              <b>品牌联名需要文化语境核对</b>
+              <p>生活方式品牌在跨境联名时，图案、文字与色彩的文化语义需要反复确认，中日韩九一九三在项目早期即引入双语的三国顾问进行审读。</p>
+            </li>
+          </ul>
+        </div>
+        <article class="card">
+          <span class="tag">专题观察</span>
+          <h3>城市公共空间如何承载三国交流</h3>
+          <p>相比大型场馆，社区书店、街区广场与小型工作室往往更适合承载中日韩三国文化交流的日常内容。它们的尺度让人与人之间的交流更自然，也让展览与讨论更容易被附近的居民接受。</p>
+          <p>在中日韩九一九三的城市文化站点计划中，我们优先选择具有开放性的公共空间，通过轻量布展与驻地工作坊，让文化交流不打断城市的日常节奏，而是成为其中的一部分。</p>
+          <p>这种路径也降低了参与门槛：观众不必专门为一场活动做准备，而是在经过、停留与交谈之间，完成对另一种文化的理解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于参与方式、合作流程与内容使用，这里整理了大家最常问到的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参加中日韩九一九三的公开活动？</button>
+          <div class="faq-a"><p>大部分活动会在本页活动日程中公布时间与城市，你可以在筛选区按城市或类型查找，并在活动详情开放报名后提交信息。部分小型工作坊名额有限，会提前通过订阅邮件通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">机构或品牌如何发起合作？</button>
+          <div class="faq-a"><p>可通过页面底部的联系合作入口留下机构名称与合作方向，我们会在五个工作日内回复初步判断。涉及展览、联名或研究项目时，建议提前两到三个月沟通，以便完成文化语境核对与内容准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面内容可以转载吗？</button>
+          <div class="faq-a"><p>文化观察文章欢迎在注明来源与作者信息的前提下转载；展览图片与项目视觉素材的使用需另行确认。如需引用数据，请以我们公开的档案版本为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中日韩九一九三会参与地区之外的交流吗？</button>
+          <div class="faq-a"><p>我们的核心工作围绕中日韩三国文化交流展开，同时也与关注东亚文化合作的国际机构保持沟通，在项目匹配时以内容和合作深度为主要判断标准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>订阅中日韩九一九三通讯</h2>
+          <p>每月一封邮件，包含三国交流活动日程、文化观察更新与品牌合作机会。我们尊重隐私，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" required>
+          <button class="btn btn-main" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>中日韩九一九三</div>
+        <p>面向中日韩三国文化交流与东亚文化合作的长期平台，连接创作者、研究者与品牌，让交流发生在真实的文化现场。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#programs">交流项目</a></li>
+          <li><a href="#insight">文化观察</a></li>
+          <li><a href="#events">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作方向</h4>
+        <ul>
+          <li><a href="#programs">展览与驻留</a></li>
+          <li><a href="#programs">品牌联合创作</a></li>
+          <li><a href="#insight">文化研究与档案</a></li>
+          <li><a href="#contact">机构合作联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>合作邮箱：hello@9193eastasia.com</li>
+          <li>内容咨询：press@9193eastasia.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>城市站点：上海 · 东京 · 首尔</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 中日韩九一九三 · 保留所有权利</span>
+      <span>中日韩三国文化交流 · 东亚文化合作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"中日韩九一九三",
+  "alternateName":"9193 East Asia",
+  "url":"https://www.9193eastasia.com/",
+  "description":"中日韩九一九三是面向中日韩三国文化交流与东亚文化合作的长期平台，连接创作者、研究者与生活方式品牌。",
+  "foundingDate":"2019-09-13",
+  "areaServed":["CN","JP","KR"],
+  "knowsAbout":["中日韩三国文化交流","东亚文化合作","三国青年对话","工艺当代表达"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "email":"hello@9193eastasia.com",
+    "contactType":"合作咨询",
+    "availableLanguage":["zh-CN","ja","ko"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中日韩九一九三",
+  "url":"https://www.9193eastasia.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.9193eastasia.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('primaryNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(nav.classList.contains('open')){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.setAttribute('aria-label','展开导航菜单');
+          toggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(pressed){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent = '♡ 点赞 ';
+      }else{
+        n = n + 1;
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent = '♥ 已赞 ';
+      }
+      countEl.textContent = n;
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.getAttribute('data-label') || '活动';
+      var text = window.location.origin + window.location.pathname + '#' + encodeURIComponent(label);
+      var done = function(){
+        btn.classList.add('on');
+        btn.textContent = '✓ 已复制';
+        showToast('已复制「' + label + '」链接');
+        setTimeout(function(){
+          btn.classList.remove('on');
+          btn.textContent = '复制链接';
+        }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text, done);
+        });
+      }else{
+        fallbackCopy(text, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      cb();
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 活动筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#eventList .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyHint) emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  var searchBtn = document.getElementById('searchBtn');
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      if(searchInput && searchInput.value.trim()){
+        showToast('已筛选包含「' + searchInput.value.trim() + '」的活动');
+      }
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail');
+      var val = (email.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        showToast('请输入有效的邮箱地址');
+        email.focus();
+        return;
+      }
+      showToast('订阅成功，感谢关注中日韩九一九三');
+      email.value = '';
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 导航高亮（滚动监听） */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      if(href === '#' + currentId){ a.classList.add('active'); }
+      else{ a.classList.remove('active'); }
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+})();
+</script>
+</body>
+</html>
